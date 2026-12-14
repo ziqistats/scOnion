@@ -3,8 +3,8 @@
 [![R-CMD-check](https://github.com/ziqistats/scOnion/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ziqistats/scOnion/actions/workflows/R-CMD-check.yaml)
 
 Concordance-aware integration of paired single-cell multiomic data.
-scOnion was called POLARIS until version 0.99.1; the old names still work
-and warn.
+
+Manuscript is available on [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.11.24.769043v1).
 
 scOnion takes two matrices measured on the same cells and returns three things
 from one closed-form spectral decomposition:
